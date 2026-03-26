@@ -1,0 +1,23 @@
+# Python / Backend
+backend/.venv/
+backend/tasks.db
+__pycache__/
+*.py[cod]
+
+# Node / Mobile
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+mobile/expo-env.d.ts
+mobile/.kotlin/
+mobile/ios/
+mobile/android/
+*.tsbuildinfo
+
+# Unrelated nested repo
+claude-android-skill/
+
+# OS
+.DS_Store
+*.pem
